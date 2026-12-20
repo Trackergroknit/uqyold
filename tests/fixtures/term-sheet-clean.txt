@@ -1,0 +1,12 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+SERIES SEED PREFERRED - SUMMARY OF TERMS (fictional test fixture)
+
+Liquidation Preference: 1x non-participating.
+
+Dividends: non-cumulative, only when and if declared by the Board.
+
+Anti-dilution: broad-based weighted average.
+
+Board: two Common directors and one Series Seed director.
+
+No-Shop: 30 days.
